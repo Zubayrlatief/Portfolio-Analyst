@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zubayr Abdullatief — CV 2026</title>
+  <style>
+    /* ── Reset ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ── Tokens ────────────────────────────────────────────── */
+    :root {
+      --gold:      #8c7a4a;
+      --gold-dk:   #7a6a3e;
+      --ink:       #111827;
+      --ink-mid:   #2a3548;
+      --ink-soft:  #5a6a7a;
+      --ink-mute:  #8a9aaa;
+      --rule:      #d8dfe8;
+      --bg:        #ffffff;
+      --bg-tint:   #f5f7fa;
+      /* System serif — no external fonts needed */
+      --serif: Georgia, 'Times New Roman', Times, serif;
+      --sans:  -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    /* ── Screen wrapper ────────────────────────────────────── */
+    html {
+      background: #dde3ec;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      font-family: var(--sans);
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+      max-width: 820px;
+      margin: 2rem auto 4rem;
+      padding: 0;
+      box-shadow: 0 2px 32px rgba(0,0,0,0.14);
+    }
+
+    /* ── Toolbar (screen only) ─────────────────────────────── */
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.7rem 1.5rem;
+      background: #111827;
+      color: #8a9aaa;
+      font-size: 11px;
+      letter-spacing: 0.05em;
+    }
+
+    .toolbar strong { color: #ffffff; }
+
+    .toolbar-hint {
+      font-size: 10.5px;
+      color: #5a6a7a;
+    }
+
+    .print-btn {
+      padding: 0.4rem 1.1rem;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-family: var(--sans);
+      color: #a89460;
+      border: 1px solid rgba(140,122,74,0.45);
+      background: rgba(140,122,74,0.07);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .print-btn:hover {
+      background: rgba(140,122,74,0.14);
+      border-color: rgba(140,122,74,0.7);
+    }
+
+    /* ── Document ──────────────────────────────────────────── */
+    .doc {
+      padding: 3.5rem 3.75rem 3rem;
+    }
+
+    /* ── Header ────────────────────────────────────────────── */
+    .cv-header {
+      padding-bottom: 1.6rem;
+      margin-bottom: 1.8rem;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .cv-name {
+      font-family: var(--serif);
+      font-size: 2.25rem;
+      font-weight: normal;
+      letter-spacing: -0.01em;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .cv-title {
+      margin-top: 0.4rem;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-mid);
+      letter-spacing: 0.02em;
+    }
+
+    .cv-sector {
+      margin-top: 0.2rem;
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .cv-contact {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.2rem 0;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+
+    .cv-contact span { display: inline; }
+
+    .cv-contact a {
+      color: var(--ink-soft);
+      text-decoration: none;
+    }
+
+    .cv-contact .sep {
+      display: inline;
+      margin: 0 0.6rem;
+      color: var(--rule);
+    }
+
+    /* ── Sections ──────────────────────────────────────────── */
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    .section-title {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold-dk);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 0.35rem;
+      margin-bottom: 1.1rem;
+    }
+
+    /* ── Summary ───────────────────────────────────────────── */
+    .summary p {
+      font-size: 13.5px;
+      line-height: 1.82;
+      color: var(--ink-mid);
+    }
+
+    .summary p + p { margin-top: 0.6rem; }
+
+    /* ── Experience ────────────────────────────────────────── */
+    .exp-item {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .exp-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .exp-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .exp-role {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-weight: normal;
+      color: var(--ink);
+    }
+
+    .exp-period {
+      font-size: 11px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .exp-company {
+      margin-top: 0.15rem;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-mid);
+    }
+
+    .exp-sector {
+      margin-top: 0.1rem;
+      font-size: 10px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-mute);
+    }
+
+    .exp-bullets {
+      margin-top: 0.65rem;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .exp-bullets li {
+      display: flex;
+      gap: 0.65rem;
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: var(--ink-mid);
+      margin-bottom: 0.3rem;
+    }
+
+    .exp-bullets li::before {
+      content: "–";
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ── Skills ────────────────────────────────────────────── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem 2rem;
+    }
+
+    .skill-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin-bottom: 0.4rem;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    .skill-tag {
+      font-size: 11.5px;
+      padding: 0.18rem 0.55rem;
+      color: var(--ink-mid);
+      background: var(--bg-tint);
+      border: 1px solid var(--rule);
+      line-height: 1.55;
+    }
+
+    .skill-tag.hi {
+      background: rgba(140,122,74,0.07);
+      border-color: rgba(140,122,74,0.28);
+      color: var(--ink);
+    }
+
+    /* ── Education ─────────────────────────────────────────── */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: baseline;
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .edu-row:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .edu-qual {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: normal;
+      color: var(--ink);
+    }
+
+    .edu-inst {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-mid);
+      margin-top: 0.1rem;
+    }
+
+    .edu-detail {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      margin-top: 0.15rem;
+    }
+
+    .edu-period {
+      font-size: 11px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ── Additional ────────────────────────────────────────── */
+    .add-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem 1.5rem;
+    }
+
+    .add-role { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .add-co   { font-size: 11.5px; color: var(--ink-soft); margin-top: 0.1rem; }
+    .add-period { font-size: 11px; color: var(--ink-mute); margin-top: 0.1rem; }
+    .add-note { font-size: 12px; color: var(--ink-soft); margin-top: 0.35rem; line-height: 1.6; }
+
+    /* ── Footer ────────────────────────────────────────────── */
+    .cv-footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-size: 10.5px;
+      color: var(--ink-mute);
+      line-height: 1.6;
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       PRINT STYLES — these control the actual PDF output
+    ═══════════════════════════════════════════════════════════ */
+    @media print {
+      /* Hide the screen toolbar */
+      .toolbar { display: none !important; }
+
+      /* Full bleed — no outer wrapper shadow/margins */
+      html { background: white; }
+
+      body {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        font-size: 12px;
+        zoom: 0.90;
+      }
+
+      .doc {
+        padding: 1.4cm 1.8cm 0.7cm;
+      }
+
+      .cv-header { padding-bottom: 0.8rem; margin-bottom: 0.9rem; }
+      .cv-name { font-size: 1.9rem; }
+      .section { margin-bottom: 0.95rem; }
+      .exp-item { margin-bottom: 0.72rem; padding-bottom: 0.72rem; }
+      .exp-bullets { margin-top: 0.45rem; }
+      .exp-bullets li { font-size: 11.5px; line-height: 1.5; margin-bottom: 0.14rem; }
+      .exp-role { font-size: 1.02rem; }
+      .summary p { font-size: 12px; line-height: 1.6; }
+      .skill-tag { font-size: 10.5px; }
+      .edu-row { margin-bottom: 0.48rem; padding-bottom: 0.48rem; }
+      .add-note { font-size: 11px; }
+      .cv-footer { margin-top: 0.6rem; padding-top: 0.45rem; page-break-inside: avoid; }
+
+      /* Keep individual entries together; let long sections flow across pages */
+      .exp-item  { page-break-inside: avoid; }
+      .edu-row   { page-break-inside: avoid; }
+      .add-grid  { page-break-inside: avoid; }
+      .section-title { page-break-after: avoid; }
+
+      /* Ensure colors print */
+      .section-title { color: #7a6a3e !important; }
+      .cv-sector     { color: #8c7a4a !important; }
+      .exp-sector    { color: #8a9aaa !important; }
+      .skill-tag.hi  {
+        background: rgba(140,122,74,0.07) !important;
+        border-color: rgba(140,122,74,0.28) !important;
+      }
+    }
+
+    /* ── Outbound results strip (SDR CV) ───────────────────── */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--rule);
+      background: var(--bg-tint);
+    }
+    .stat { padding: 0.7rem 0.9rem; border-left: 1px solid var(--rule); }
+    .stat:first-child { border-left: none; }
+    .stat-num { font-family: var(--serif); font-size: 1.55rem; line-height: 1.1; color: var(--ink); }
+    .stat-label { margin-top: 0.2rem; font-size: 10.5px; line-height: 1.4; color: var(--ink-soft); }
+    .stats-note { margin-top: 0.45rem; font-size: 10.5px; color: var(--ink-mute); }
+    .compact p { font-size: 12px; color: var(--ink-mid); line-height: 1.65; }
+    .compact p + p { margin-top: 0.25rem; }
+    .compact strong { color: var(--ink); font-weight: 600; }
+    @media print {
+      .stat { padding: 0.45rem 0.7rem; }
+      .stat-num { font-size: 1.3rem; }
+      .stat-label { font-size: 9.5px; }
+      .stats { background: #f5f7fa !important; }
+      .compact p { font-size: 11px; line-height: 1.5; }
+      body { zoom: 0.85; }
+      .doc { padding: 1.2cm 1.7cm 0.5cm; }
+      .section { margin-bottom: 0.8rem; }
+      .exp-item { margin-bottom: 0.55rem; padding-bottom: 0.55rem; }
+      .skills-grid { gap: 0.6rem 2rem; }
+      .skill-tag { padding: 0.1rem 0.45rem; }
+    }
+
+    /* A4 page setup */
+    @page {
+      size: A4;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Toolbar (hidden when printing) ─────────────────── -->
+  <div class="toolbar">
+    <span><strong>Zubayr Abdullatief</strong> &nbsp;·&nbsp; SDR / BDR CV 2026</span>
+    <div style="display:flex;align-items:center;gap:1.5rem;">
+      <span class="toolbar-hint">Chrome/Edge: Ctrl+P → Save as PDF → A4 → Background graphics ✓</span>
+      <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <div class="doc">
+
+    <!-- ── HEADER ─────────────────────────────────────────── -->
+    <header class="cv-header">
+      <h1 class="cv-name">Zubayr Abdullatief</h1>
+      <p class="cv-title">Sales Development Representative &nbsp;·&nbsp; Outbound Prospecting &nbsp;·&nbsp; B2B SaaS</p>
+      <p class="cv-sector">Cold email &nbsp;·&nbsp; Video prospecting &nbsp;·&nbsp; Discovery calls &nbsp;·&nbsp; Available for UK &amp; US hours</p>
+      <div class="cv-contact">
+        <a href="mailto:business.zubayr@gmail.com">business.zubayr@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="tel:+27685070088">068 507 0088</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/zubayrlatief" target="_blank">linkedin.com/in/zubayrlatief</a>
+        <span class="sep">|</span>
+        <a href="https://zubayrabdullatief.vercel.app/" target="_blank">zubayrabdullatief.vercel.app</a>
+        <span class="sep">|</span>
+        <span>Cape Town, South Africa</span>
+      </div>
+    </header>
+
+    <!-- ── SUMMARY ────────────────────────────────────────── -->
+    <section class="section summary">
+      <h2 class="section-title">Professional Summary</h2>
+      <p>I already do the SDR job for my own software business: I build the lead lists, write and send the cold sequences, follow up, record personal video walkthroughs for interested prospects, and run discovery calls with accounting and financial-advisory firm owners. I track every number. Now I want to do it inside a sales team with real coaching and a quota. My development background lets me explain a SaaS product credibly, and analyst roles in gold trading and insurance mean I'm at ease talking money with financial buyers.</p>
+    </section>
+
+    <!-- ── OUTBOUND RESULTS ───────────────────────────────── -->
+    <section class="section">
+      <h2 class="section-title">Outbound Results &nbsp;·&nbsp; 2026</h2>
+      <div class="stats">
+        <div class="stat"><p class="stat-num">464</p><p class="stat-label">SA accounting &amp; financial-advisory firms prospected</p></div>
+        <div class="stat"><p class="stat-num">1,263</p><p class="stat-label">cold emails sent in a 4-step sequence (day 0, 3, 7, 12)</p></div>
+        <div class="stat"><p class="stat-num">20</p><p class="stat-label">replies from real people (4.3% of firms); 7 asked for a demo, walkthrough or pricing</p></div>
+        <div class="stat"><p class="stat-num">11</p><p class="stat-label">sales meetings held with business owners (cold email, LinkedIn &amp; referrals)</p></div>
+      </div>
+      <p class="stats-note">Email figures cover my own campaign, 14 Sep – 7 Nov 2026: self-sourced and self-sent from 5 mailboxes, ramped to 80 emails a day, taken from my campaign database.</p>
+    </section>
+
+    <!-- ── EXPERIENCE ─────────────────────────────────────── -->
+    <section class="section">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="exp-item">
+        <div class="exp-row">
+          <h3 class="exp-role">Founder &nbsp;·&nbsp; Sales &amp; Delivery</h3>
+          <span class="exp-period">Feb 2025 – Present</span>
+        </div>
+        <p class="exp-company">Zar Media Group &nbsp;·&nbsp; Cape Town</p>
+        <p class="exp-sector">B2B Software · Accounting, Compliance &amp; Financial Services</p>
+        <ul class="exp-bullets">
+          <li>Run the full outbound motion solo: scrape and clean lead lists, verify emails, write the sequences, manage sender reputation across 5 mailboxes, and book and run discovery calls</li>
+          <li>Diagnosed a 7.7% bounce rate (safe is under 2%), traced it to unverified addresses, and shipped a verification gate that blocks invalid emails before first contact</li>
+          <li>Answer interested prospects with a personal Loom walkthrough; use discovery to find the real problem before demoing (e.g. one firm's work was trapped in staff inboxes, not a missing client portal)</li>
+          <li>Won and delivered paid software builds for clients including an accounting consultancy (client portal), a medical practice, a legal-claims intake funnel and a regtech governance platform (contract Product Engineer, Integrity Architecture)</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-row">
+          <h3 class="exp-role">Analyst</h3>
+          <span class="exp-period">Nov 2025 – Present</span>
+        </div>
+        <p class="exp-company">SA Bullion &nbsp;·&nbsp; Cape Town, On-site</p>
+        <p class="exp-sector">Precious Metals · Commodity Trading</p>
+        <ul class="exp-bullets">
+          <li>Report on precious metals inventory positions, movements and discrepancies for senior management at South Africa's leading gold and bullion dealer</li>
+          <li>Reconcile commodity datasets in advanced Excel (pivots, macros, INDEX-MATCH) and build management dashboards</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-row">
+          <h3 class="exp-role">Data Analyst</h3>
+          <span class="exp-period">Jun 2025 – Nov 2025</span>
+        </div>
+        <p class="exp-company">O'Brien Financial &nbsp;·&nbsp; Cape Town, On-site</p>
+        <p class="exp-sector">Short-Term Insurance · Regulated Financial Services</p>
+        <ul class="exp-bullets">
+          <li>Managed client financial cases from intake to resolved claim; built Power BI visuals used by senior advisors in client settlement discussions</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ── SKILLS ──────────────────────────────────────────── -->
+    <section class="section">
+      <h2 class="section-title">Sales Toolkit</h2>
+      <div class="skills-grid">
+        <div>
+          <p class="skill-label">Prospecting &amp; Calls</p>
+          <div class="skill-tags">
+            <span class="skill-tag hi">Cold Email Sequences</span>
+            <span class="skill-tag hi">Loom Video Prospecting</span>
+            <span class="skill-tag hi">LinkedIn Outreach</span>
+            <span class="skill-tag hi">Discovery Questioning</span>
+            <span class="skill-tag hi">Objection Handling</span>
+            <span class="skill-tag hi">Follow-up Cadences</span>
+          </div>
+        </div>
+        <div>
+          <p class="skill-label">Data &amp; Tools</p>
+          <div class="skill-tags">
+            <span class="skill-tag">List Building &amp; Verification</span>
+            <span class="skill-tag">Deliverability</span>
+            <span class="skill-tag">Pipeline Tracking</span>
+            <span class="skill-tag">Excel &amp; Power BI</span>
+            <span class="skill-tag">SQL &amp; Python</span>
+            <span class="skill-tag">React / Next.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EDUCATION + EARLIER ─────────────────────────────── -->
+    <section class="section compact">
+      <h2 class="section-title">Education &amp; Earlier Experience</h2>
+      <p><strong>BCom Information &amp; Technology Management</strong>, MANCOSA &nbsp;·&nbsp; in progress, 2025 – 2027</p>
+      <p><strong>Full Stack Development Certificate</strong>, Life Choices Academy, 2024 &nbsp;·&nbsp; <strong>Matric</strong>, Claremont High School, 2023 (Pure Maths, Physical Science)</p>
+      <p><strong>Full Stack Developer (internship)</strong>, LC Studio, Sep 2024 – Jun 2025: built reporting and data tools (TypeScript, Python, SQL, Node.js) in an Agile/Scrum team</p>
+      <p><strong>Surf Coach</strong>, Surf Emporium Muizenberg, 2023 – 2025: coached international clients, built a repeat-client base &nbsp;·&nbsp; <strong>The Car Bath</strong>, 2022: started and ran a car-wash business while at school</p>
+    </section>
+
+    <footer class="cv-footer">
+      References available on request &nbsp;·&nbsp; 2-minute intro video and a recorded mock cold call available on request &nbsp;·&nbsp; <a href="https://zubayrabdullatief.vercel.app/" style="color:inherit;">zubayrabdullatief.vercel.app</a>
+    </footer>
+
+  </div>
+
+</body>
+</html>
