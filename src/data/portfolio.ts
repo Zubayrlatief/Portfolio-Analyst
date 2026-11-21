@@ -1,12 +1,12 @@
 export const siteConfig = {
-  name: "Zubayr Abdullatif",
-  title: "Product Engineer · Founder · B2B SaaS & Technology Sales",
-  sector: "Product & Frontend Engineering · B2B SaaS · Fintech & Compliance Solutions",
+  name: "Zubayr Abdullatief",
+  title: "Product Engineer · B2B SaaS & Technology Sales",
+  sector: "Product & Frontend Engineering · White-Label B2B Software · Compliance & RegTech",
   location: "Cape Town, South Africa",
-  currentRole: "Founder · Zar Media Group",
+  currentRole: "Product Engineer · Integrity Architecture",
   credentials: "BCom Information Technology Management · MANCOSA",
   tagline:
-    "Product engineer and founder. I build the product and I sell it — Product Engineer for the Governance Portal and Design System at Integrity Architecture, and founder of a B2B SaaS business where I own the full sales cycle from discovery and demos through negotiation and close.",
+    "Product engineer and operator. I build the product and I sell it — I lead frontend and product development for the Governance Portal and Design System at Integrity Architecture, and co-founded a B2B SaaS business where I own the full sales cycle from discovery and demos through negotiation and close.",
   email: "business.zubayr@gmail.com",
   phone: "068 507 0088",
   phoneHref: "tel:+27685070088",
@@ -17,7 +17,7 @@ export const siteConfig = {
 };
 
 export const heroStats = [
-  { value: "20+", label: "Client projects shipped end-to-end" },
+  { value: "13", label: "Client projects shipped end-to-end" },
   { value: "B2B", label: "SaaS sold locally & internationally" },
   { value: "03", label: "Regulated sectors served — compliance, accounting, finance" },
   { value: "BCom", label: "Commerce & IT Management" },
@@ -32,9 +32,9 @@ export const navLinks = [
 ];
 
 export const aboutParagraphs = [
-  "I am the founder of Zar Media Group, a Cape Town software business selling B2B SaaS to local and international clients in the compliance, accounting, and financial services sectors. I own the full sales cycle — prospecting, high-level discovery meetings, product demonstrations, negotiation, and close — and I represent the company directly in the room where deals happen.",
-  "I am also a product engineer, not only a seller. Integrity Architecture lists me on its leadership and delivery team as Product Engineer for the Governance Portal and Design System — I own the portal surfaces operators work in day to day, building enterprise UI and UX for governance workflows such as consent capture, evidence intake, audit trails, and release gating, and I own the design system that drives frontend delivery across the platform.",
-  "Beyond the deal, I operate the business end-to-end: I have shipped dozens of client projects while managing expectations, scope, and delivery timelines; I run the marketing function with weekly ad creative production; and I have built secure Azure cloud infrastructure to automate business processes and protect sensitive client documents. Analyst roles at SA Bullion and O'Brien Financial add direct exposure to client-facing reporting and regulated financial environments.",
+  "I am a co-founder of Zar Media Group, a Cape Town software business selling B2B SaaS to local and international clients in the compliance, accounting, and financial services sectors. I own the full sales cycle — prospecting, high-level discovery meetings, product demonstrations, negotiation, and close — and I represent the company directly in the room where deals happen.",
+  "I am also a product engineer, not only a seller. I lead frontend and product development for the Governance Portal and Design System at Integrity Architecture, a RegTech platform I work with on an equity basis — building enterprise UI and UX for governance workflows such as consent capture, evidence intake, audit trails, and release gating, and owning the design system that drives frontend delivery across the platform.",
+  "Beyond the deal, my co-founder and I operate the business end-to-end: I have shipped 13 client projects while managing expectations, scope, and delivery timelines; I run the marketing function with weekly ad creative production; and I have built secure Azure cloud infrastructure to automate business processes and protect sensitive client documents. My roles at SA Bullion and O'Brien Financial add direct exposure to client-facing reporting and regulated financial environments.",
   "I am completing a BCom in Information and Technology Management at MANCOSA. I am actively seeking high-ticket technology sales roles — B2B SaaS, fintech, or enterprise software — where technical credibility and commercial drive are what close deals.",
 ];
 
@@ -44,7 +44,7 @@ export const whatIBring = [
   { label: "Full Sales Cycle Ownership", detail: "Prospecting, discovery, demos, negotiation, and close — locally and internationally" },
   { label: "Technical Credibility", detail: "Founder-level product depth; fluent with both buyers and engineering teams" },
   { label: "Marketing & Pipeline", detail: "Weekly ad creative production, campaign management, and lead generation" },
-  { label: "Delivery Discipline", detail: "Dozens of projects shipped while managing client expectations and timelines" },
+  { label: "Delivery Discipline", detail: "13 projects shipped while managing client expectations and timelines" },
   { label: "Regulated Environment Experience", detail: "Compliance, accounting, and financial services clients and employers" },
   { label: "Secure Cloud Infrastructure", detail: "Azure environments built to automate operations and prevent document leakage" },
 ];
@@ -62,9 +62,39 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Founder",
+    role: "Product Engineer · Governance Portal & Design System",
+    company: "Integrity Architecture",
+    sector: "RegTech · Audit Infrastructure · Enterprise Product",
+    period: "Apr 2026 – Present",
+    location: "Cape Town · Contract · Equity engagement",
+    logo: "/images/employers/integrity-architecture.png",
+    featured: true,
+    highlights: [
+      "Lead frontend and product development for the governance portal and design system — engaged on an equity basis",
+      "Build enterprise portal UI and UX for governance workflows — consent capture, evidence intake, audit trails, and release gating — as accessible, responsive workflow design across devices",
+      "Own the design system driving frontend delivery, keeping components, typography, and interaction patterns consistent across the public platform and the authenticated portal",
+      "Run the commercial side alongside the build — client discovery, platform demonstrations to enterprise prospects, and scoping work through to close",
+    ],
+  },
+  {
+    role: "Inventory Analyst",
+    company: "SA Bullion",
+    sector: "Precious Metals · Commodity Trading",
+    period: "Nov 2025 – Dec 2026",
+    location: "Cape Town · On-site",
+    logo: "/images/employers/sa-bullion.png",
+    featured: true,
+    highlights: [
+      "Produce structured reporting on precious metals inventory positions — tracking stock levels, movements, and discrepancies within South Africa's leading gold and bullion trading firm",
+      "Rebuilt legacy manual inventory and reporting processes into automated workflows, introducing AI-assisted tooling that removed repetitive data handling and improved both turnaround time and record accuracy",
+      "Validate and reconcile commodity datasets using advanced Excel (pivot tables, macros, VLOOKUP/INDEX-MATCH) to ensure reporting accuracy and decision-grade data quality",
+      "Deliver management-ready dashboards and visualisations supporting inventory planning, operational reconciliation, and senior-level review",
+    ],
+  },
+  {
+    role: "Lead Product Developer (Co-Founder)",
     company: "Zar Media Group",
-    sector: "B2B SaaS · Fintech · Compliance & Professional Services",
+    sector: "White-Label B2B Software · Compliance & Professional Services",
     period: "Feb 2025 – Present",
     location: "Cape Town",
     logo: "/images/employers/zar-media-group.jpg",
@@ -72,39 +102,11 @@ export const experience: ExperienceItem[] = [
     highlights: [
       "Sold B2B SaaS internationally and locally — representing the company in high-level sales meetings and owning discovery, product demonstrations, and negotiation through to close",
       "Developed and commercialised independent software products for the compliance, accounting, and financial sectors, taking each from concept through to paying clients",
-      "Shipped dozens of client projects end-to-end while managing client expectations, scope, and delivery timelines from kickoff to handover",
+      "Built a core platform once and white-labelled it for multiple clients — deploying the same underlying product under each client's own brand rather than rebuilding from scratch",
+      "Shipped 13 client projects end-to-end while managing client expectations, scope, and delivery timelines from kickoff to handover",
       "Ran the marketing function, producing weekly ad creatives that sustained audience engagement and fed the sales pipeline",
       "Provisioned and administered Azure virtual private servers to automate core business processes, architecting fully secure cloud environments that mitigate sensitive-document leakage risk for clients in regulated industries",
-      "Delivered a doctor-led medical negligence claim assessment platform (Medical Malpractice Claims) — a free case review intake funnel built for a sensitive, high-consideration enquiry across private and public sector matters",
-    ],
-  },
-  {
-    role: "Product Engineer · Governance Portal & Design System",
-    company: "Integrity Architecture",
-    sector: "RegTech · Audit Infrastructure · Enterprise Product",
-    period: "2026 – Present",
-    location: "Cape Town",
-    logo: "/images/employers/integrity-architecture.png",
-    featured: true,
-    highlights: [
-      "Named on the company's leadership and delivery team as Product Engineer, owning the portal surfaces operators work in day to day",
-      "Build enterprise portal UI and UX for governance workflows — consent capture, evidence intake, audit trails, and release gating — as accessible, responsive workflow design across devices",
-      "Own the design system driving frontend delivery, keeping components, typography, and interaction patterns consistent across the public platform and the authenticated portal",
-      "Work the product end-to-end with the commercial side — shaping scope from client discovery through to demonstrating the platform to enterprise prospects",
-    ],
-  },
-  {
-    role: "Analyst",
-    company: "SA Bullion",
-    sector: "Precious Metals · Commodity Trading",
-    period: "Nov 2025 – Present",
-    location: "Cape Town · On-site",
-    logo: "/images/employers/sa-bullion.png",
-    featured: true,
-    highlights: [
-      "Produce structured reporting on precious metals inventory positions — tracking stock levels, movements, and discrepancies within South Africa's leading gold and bullion trading firm",
-      "Validate and reconcile commodity datasets using advanced Excel (pivot tables, macros, VLOOKUP/INDEX-MATCH) to ensure reporting accuracy and decision-grade data quality",
-      "Deliver management-ready dashboards and visualisations supporting inventory planning, operational reconciliation, and senior-level review",
+      "Delivered across accounting, tax advisory, legal, healthcare and manufacturing — including an audit and compliance portal for a SAICA-registered accounting firm and a multi-office asset protection and tax structuring practice",
     ],
   },
   {
@@ -117,6 +119,7 @@ export const experience: ExperienceItem[] = [
     featured: true,
     highlights: [
       "Delivered financial data analysis within a regulated short-term insurance and financial services environment — maintaining data accuracy and regulatory compliance throughout",
+      "Dealt directly with short-term insurance clients — handling case enquiries, gathering the documentation each case required, and keeping clients updated through to claim resolution",
       "Extracted, cleaned, and modelled client financial datasets in Excel; built structured Power BI visualisations used by senior advisors in client settlement discussions",
       "Managed client financial cases from data intake through to resolved claim outcomes, ensuring auditability and data integrity at each stage",
     ],
@@ -150,15 +153,6 @@ export type ProjectItem = {
 };
 
 export const projects: ProjectItem[] = [
-  {
-    name: "Integrity Architecture",
-    description:
-      "Governance and compliance infrastructure platform — enforcing consent, audit trails, and accountability workflows for regulated financial and corporate operational environments.",
-    url: "https://integrityarchitecture.co.za/",
-    tags: ["Governance", "Compliance", "Financial Ops"],
-    image: "/images/projects/integrity-architecture.png",
-    relevance: "Directly applicable to regulated financial institution workflows",
-  },
   {
     name: "ABC Inc · Client Portal",
     description:
@@ -213,6 +207,15 @@ export const projects: ProjectItem[] = [
     image: "/images/projects/modulux.png",
   },
   {
+    name: "Integrity Architecture",
+    description:
+      "Governance and compliance infrastructure platform — enforcing consent, audit trails, and accountability workflows for regulated financial and corporate operational environments.",
+    url: "https://integrityarchitecture.co.za/",
+    tags: ["Governance", "Compliance", "Financial Ops"],
+    image: "/images/projects/integrity-architecture.png",
+    relevance: "Directly applicable to regulated financial institution workflows",
+  },
+  {
     name: "CSuits",
     description:
       "Menswear e-commerce storefront — full checkout with card, Apple Pay, Instant EFT and Capitec Pay, WhatsApp-based sizing, group-order discounting, and tracked nationwide delivery.",
@@ -243,7 +246,7 @@ export const projects: ProjectItem[] = [
     description:
       "Agency hub for financial services and professional firms — client portals, document management, and operational systems for accounting and compliance clients.",
     url: "https://zarmediagroup.com/",
-    tags: ["Fintech", "Professional Services", "Portals"],
+    tags: ["White-Label Software", "Professional Services", "Portals"],
     image: "/images/projects/zar-media-group-portal.png",
     imageFit: "contain",
   },
@@ -372,7 +375,7 @@ export const additionalExperience: ExperienceItem[] = [
     period: "Apr – Dec 2022",
     location: "Cape Town · Part-time",
     highlights: [
-      "Founded and operated a customer-facing business whilst in secondary school — managing marketing, scheduling, financial oversight, and customer acquisition",
+      "Founded and operated a customer-facing business whilst in secondary school — managing marketing, scheduling, financial oversight, and customer acquisition; handed it over as a going concern and it still trades today",
     ],
   },
   {
